@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="US-ASCII" standalone="yes"?>
+<cof>
+  <eprom_name>EPCQ16A</eprom_name>
+  <flash_loader_device>10CL016Y</flash_loader_device>
+  <output_filename>output_files/vidor_daq_qspi.jic</output_filename>
+  <n_pages>1</n_pages>
+  <width>1</width>
+  <mode>7</mode>
+  <sof_data>
+    <user_name>Page_0</user_name>
+    <page_flags>1</page_flags>
+    <bit0>
+      <sof_filename>output_files/vidor_daq.sof</sof_filename>
+    </bit0>
+  </sof_data>
+  <version>10</version>
+  <create_cvp_file>0</create_cvp_file>
+  <create_hps_iocsr>0</create_hps_iocsr>
+  <auto_create_rbf>0</auto_create_rbf>
+  <options>
+    <map_file>1</map_file>
+    <option_start_address>0</option_start_address>
+    <dynamic_compression>1</dynamic_compression>
+  </options>
+  <advanced_options>
+    <ignore_epcs_id_check>2</ignore_epcs_id_check>
+    <ignore_condone_check>2</ignore_condone_check>
+    <plc_adjustment>0</plc_adjustment>
+    <post_chain_bitstream_pad_bytes>-1</post_chain_bitstream_pad_bytes>
+    <post_device_bitstream_pad_bytes>-1</post_device_bitstream_pad_bytes>
+    <bitslice_pre_padding>1</bitslice_pre_padding>
+  </advanced_options>
+  <page_start_address>
+    <page_0>0x00080000</page_0>
+  </page_start_address>
+</cof>

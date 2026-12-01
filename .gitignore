@@ -1,0 +1,34 @@
+# Local-only network configuration
+/Sketch/project_secrets.h
+/Sketch/arduino_secrets.h
+
+# Generated FPGA and NEORV32 build outputs
+/Sketch/app.ttf
+/vidor_daq_vhdl/vhdl_daq/project/db/
+/vidor_daq_vhdl/vhdl_daq/project/incremental_db/
+/vidor_daq_vhdl/vhdl_daq/project/output_files/
+/vidor_daq_vhdl/vhdl_daq/project/*.qws
+/vidor_daq_vhdl/vhdl_daq/project/*.qsf.backup
+/vidor_daq_vhdl/vhdl_daq/sw/build/
+/vidor_daq_vhdl/vhdl_daq/sw/*.elf
+/vidor_daq_vhdl/vhdl_daq/sw/*.bin
+/neorv32-main/**/build/
+/neorv32-main/sw/image_gen/image_gen.exe
+
+# Local tools, recovery projects, and downloaded archives
+/.vscode/
+/VidorBitstream-release/
+/VidorFPGARecovery/
+/VidorTest/
+/NINA.bin
+*.pdf
+*.zip
+*.bin
+*.elf
+*.jic
+*.pof
+*.sof
+*.svf
+*.ttf
+*.qws
+*.qsf.backup
