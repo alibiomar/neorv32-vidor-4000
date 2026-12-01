@@ -1,4 +1,6 @@
-# NEORV32 on the MKR Vidor 4000
+# neorv32-vidor-4000
+
+## NEORV32 on the MKR Vidor 4000
 
 FPGA DAQ and coprocessor experiments for the Arduino MKR Vidor 4000. The current
 design combines a NEORV32 soft core, memory-mapped CAN and SPI peripherals,
